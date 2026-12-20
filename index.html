@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>StockEase — Inventory, Simplified</title>
+<meta name="claude:search" content="StockEase is a demo inventory management dashboard. Browse KPIs and charts, manage products, categories, suppliers and stock movements, search, filter, sort and export CSV. Forest-green SaaS look with light and dark themes, similar to Zoho Inventory.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+</head>
+<body>
+<div id="pb"></div><div id="auth" hidden><div class="card ac"><div class="logo"><svg width="26" height="26" viewBox="0 0 26 26"><rect width="26" height="26" rx="7" fill="#10b981"/><path d="M6 17l7-8 7 8M9 20h8" stroke="#ecfdf5" stroke-width="2" fill="none" stroke-linecap="round"/></svg>StockEase</div><h3 id="at">Sign in</h3><form id="af" novalidate><label for="ae">Email</label><input id="ae" type="email" autocomplete="email"><div id="apw"><label for="ap">Password</label><input id="ap" type="password" autocomplete="current-password"></div><div class="err" id="aer" role="alert"></div><button class="btn p" id="ab" style="width:100%;margin-top:8px">Sign in</button></form><p class="al" id="aln"><a href="#" data-a="login">Sign in</a> · <a href="#" data-a="register">Create account</a> · <a href="#" data-a="reset">Forgot password?</a></p><button class="btn" id="ad" style="width:100%">Explore demo (no sign-up)</button><p class="al" id="acf"></p></div></div>
+<aside id="sb"><div class="logo"><svg width="26" height="26" viewBox="0 0 26 26"><rect width="26" height="26" rx="7" fill="currentColor"/><path d="M6 17l7-8 7 8M9 20h8" stroke="#ecfdf5" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span class="l">StockEase</span></div>
+<button class="nav on" data-v="ov" title="Overview"><span class="i">▦</span><span class="l">Overview</span></button><button class="nav" data-v="pr" title="Products"><span class="i">▣</span><span class="l">Products</span></button><button class="nav" data-v="ca" title="Categories"><span class="i">◫</span><span class="l">Categories</span></button><button class="nav" data-v="mv" title="Stock Movements"><span class="i">⇅</span><span class="l">Stock Movements</span></button><button class="nav" data-v="su" title="Suppliers"><span class="i">☰</span><span class="l">Suppliers</span></button>
+<div style="flex:1"></div><button class="btn s" id="rs">Reset demo data</button><button class="btn s" id="si">Sign in</button><button class="btn s" id="so" hidden>Sign out</button><button class="btn s" id="cl" aria-label="Collapse sidebar">‹</button></aside>
+<main><header><button class="btn menu" id="mb" aria-label="Menu">☰</button><h1 id="ttl"></h1><span class="demo" id="bd">Demo mode · sample data</span><button class="btn" id="th" aria-label="Toggle theme">◐ Theme</button></header><div id="v"></div></main>
+<dialog id="m"></dialog><div id="toast" aria-live="polite"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/config.js"></script>
+<script src="js/database.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/app.js"></script>
+</body></html>

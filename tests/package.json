@@ -1,0 +1,1 @@
+{"name":"stockease-tests","private":true,"scripts":{"test":"node demo.test.js && node cloud.test.js && node schema.test.mjs"},"devDependencies":{"jsdom":"^24.0.0","@electric-sql/pglite":"^0.2.0"}}
